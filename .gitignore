@@ -5,3 +5,4 @@ build/
 # Your real store settings (copy from Config/LicenseConfig.example.json)
 Config/LicenseConfig.json
 Icon/AppIcon.iconset/
+dist/

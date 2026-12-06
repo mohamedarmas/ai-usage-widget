@@ -7,10 +7,13 @@ A tiny native macOS widget that shows how much of your **Claude** and **Codex** 
 - Everything stays on your Mac. No prompts are sent, and the app never reads your credentials.
 
 **Free for 30 days of use, then pay what you want (one time, no subscription).** The trial counts only the days you actually run the app.
-[Get a license →](https://YOURSTORE.lemonsqueezy.com/buy/YOUR-PRODUCT-ID)
+Website: https://mohamedarmas.github.io/ai-usage-widget/
 
 ## Install
-Download the latest `.dmg` from [Releases](../../releases), drag the app to Applications and open it. The gauge icon appears in your menu bar.
+1. Download `AI-Usage-Widget.zip` from the [latest release](../../releases/latest) and unzip it.
+2. Drag **AI Usage Widget.app** into **Applications** and open it.
+3. macOS will say it can't verify the developer, because the app isn't notarized yet. Go to **System Settings ▸ Privacy & Security**, scroll down and click **Open Anyway**. You only need to do this once.
+4. The gauge icon appears in your menu bar. For Claude, open **Settings ▸ Data ▸ Install Claude bridge**. Codex works automatically if you're signed in to the Codex CLI.
 
 ### Build from source
 ```sh
