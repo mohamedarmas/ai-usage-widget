@@ -1,0 +1,7 @@
+{
+  "storeID": 0,
+  "productID": 0,
+  "checkoutURL": "https://YOURSTORE.lemonsqueezy.com/buy/YOUR-PRODUCT-ID",
+  "minimumPrice": "$4.99",
+  "trialDays": 30
+}
