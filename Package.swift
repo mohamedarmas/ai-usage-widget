@@ -2,10 +2,10 @@
 import PackageDescription
 
 let package = Package(
-    name: "AIUsageWidget",
+    name: "Meterly",
     platforms: [.macOS(.v14)],
     targets: [
-        .executableTarget(name: "AIUsageWidget", path: "Sources/AIUsageWidget"),
+        .executableTarget(name: "Meterly", path: "Sources/Meterly"),
         .executableTarget(name: "claude-bridge", path: "Sources/claude-bridge"),
     ]
 )

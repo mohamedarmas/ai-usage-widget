@@ -260,7 +260,7 @@ struct LockedView: View {
         let s = settings.scale
         VStack(spacing: 8 * s) {
             HStack(spacing: 10 * s) { LogoView(provider: .claude, size: 22 * s); LogoView(provider: .codex, size: 22 * s) }
-            Text("Thanks for trying AI Usage Widget!").font(.system(size: 12 * s, weight: .semibold))
+            Text("Thanks for trying Meterly!").font(.system(size: 12 * s, weight: .semibold))
             Text("Your \(LicenseConfig.trialDays) days of free use are over. It's made by an independent developer — pay what you want (from \(LicenseConfig.minimumPrice), once, no subscription) to keep using it.")
                 .font(.system(size: 10 * s)).foregroundStyle(.secondary).multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)

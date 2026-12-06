@@ -98,7 +98,7 @@ struct SettingsView: View {
                 }
                 Text(license.state == .licensed
                      ? "Thank you for supporting independent development! ❤️"
-                     : "AI Usage Widget is made by an independent developer. The trial counts only days you actually use it. After that it's pay what you want, from \(LicenseConfig.minimumPrice), one time, no subscription.")
+                     : "Meterly is made by an independent developer. The trial counts only days you actually use it. After that it's pay what you want, from \(LicenseConfig.minimumPrice), one time, no subscription.")
                     .font(.caption).foregroundStyle(.secondary)
                 if license.state == .licensed {
                     Button("Deactivate on this Mac") { Task { await license.deactivate() } }.disabled(license.busy)

@@ -96,7 +96,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         statusItem.autosaveName = "AIUsageWidgetStatusItem"
         statusItem.isVisible = true
         if let b = statusItem.button {
-            b.image = NSImage(systemSymbolName: "gauge.with.dots.needle.67percent", accessibilityDescription: "AI Usage Widget")
+            let img = Bundle.main.image(forResource: "MenuIcon") ?? NSImage(systemSymbolName: "gauge.with.dots.needle.67percent", accessibilityDescription: nil)
+            img?.isTemplate = true
+            img?.size = NSSize(width: 18, height: 18)
+            img?.accessibilityDescription = "Meterly"
+            b.image = img
         }
         let m = NSMenu()
         let toggle = NSMenuItem(title: "Hide Widget", action: #selector(toggleWidget), keyEquivalent: "")
@@ -106,7 +110,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let prev = NSMenuItem(title: "Preview Mode (sample data)", action: #selector(togglePreview), keyEquivalent: "")
         prev.tag = 2; m.addItem(prev)
         m.addItem(.separator())
-        m.addItem(NSMenuItem(title: "Quit AI Usage Widget", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q"))
+        m.addItem(NSMenuItem(title: "Quit Meterly", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q"))
         for i in m.items where i.action != #selector(NSApplication.terminate(_:)) { i.target = self }
         statusItem.menu = m
     }
@@ -120,7 +124,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             let v = SettingsView(claude: claudeState, codex: codexState, onRefresh: { [weak self] in self?.refresh() })
                 .environmentObject(settings).environmentObject(license)
             let w = NSWindow(contentViewController: NSHostingController(rootView: v))
-            w.title = "AI Usage Widget Settings"
+            w.title = "Meterly Settings"
             w.styleMask = [.titled, .closable]
             w.isReleasedWhenClosed = false
             w.center()

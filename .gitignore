@@ -6,3 +6,6 @@ build/
 Config/LicenseConfig.json
 Icon/AppIcon.iconset/
 dist/
+marketing/
+Icon/concepts/
+Icon/concepts.swift

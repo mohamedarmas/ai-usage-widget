@@ -130,7 +130,7 @@ final class LicenseManager: ObservableObject {
                 return
             }
             guard matchesProduct(r) else {
-                message = "This license key is not for AI Usage Widget."
+                message = "This license key is not for Meterly."
                 _ = try? await post("deactivate", ["license_key": key, "instance_id": inst])
                 return
             }

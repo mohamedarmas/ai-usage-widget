@@ -191,7 +191,7 @@ final class CodexSource {
         }
         process = p; stdinPipe = inP; initialized = false; buffer.removeAll()
         send(["method": "initialize", "id": 0,
-              "params": ["clientInfo": ["name": "ai_usage_widget", "title": "AI Usage Widget", "version": "1.0"]]])
+              "params": ["clientInfo": ["name": "meterly", "title": "Meterly", "version": "1.1.0"]]])
     }
 
     func stop() {
